@@ -74,3 +74,12 @@ The SDK checks the live quote against max_credits immediately before submission.
 - TimeoutError stops polling only. If submission lost its response, repeat the same payload with the original request UUID to avoid duplicate charges. Never automatically resubmit an unknown result under a fresh ID.
 
 Run tests with `python -m pip install pytest` followed by `python -m pytest`. Tests simulate the API and consume no credits.
+
+## Official Cormak SDKs
+
+Use a server-side SDK to track generation jobs from your application. Choose the client for your runtime and keep the request ID with your queue record.
+
+| Task | PHP | Python |
+| --- | --- | --- |
+| Video | [PHP guide](https://cormak.app/developers/php-ai-video-generator) · [Source](https://github.com/ecabpro-sudo/cormak-video-php) · [Composer](https://packagist.org/packages/cormak/video) | [Python SDK](https://github.com/ecabpro-sudo/cormak-video) |
+| 3D | [PHP guide](https://cormak.app/developers/php-ai-3d-generator) · [Source](https://github.com/ecabpro-sudo/cormak-3d-php) · [Composer](https://packagist.org/packages/cormak/3d) | [Python SDK](https://github.com/ecabpro-sudo/cormak-3d) |
